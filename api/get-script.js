@@ -6,18 +6,7 @@ export default function handler(req, res) {
     return res.status(403).json({ error: 'forbidden' });
   }
 
-  const script = `// ==UserScript==
-// @name         TripleA Refund G - Firefox
-// @namespace    _
-// @version      4.0
-// @description  Timeline modifier for refund purchase on TripleA app
-// @author       G2G Refund
-// @match        https://app.triple-a.io/*
-// @match        https://*.triple-a.io/*
-// @grant        none
-// ==/UserScript==
-
-(function(){
+  const script = `(function(){
   'use strict';
 
   const _x1 = 'YmMxcXZkbThjM3dyczV6MGt3YTdrMG1mNnlmN3o2OW1tNHI0c3B6bGtx';
